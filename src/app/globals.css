@@ -1,14 +1,46 @@
 html,
 body {
-  --bs-light-rgb: 236, 236, 236;
+  --bs-dark: var(--nat-navbar-bg);
+  --bs-dark-rgb: var(--nat-navbar-bg-rgb);
   box-sizing: border-box;
   height: 100%;
   padding: 0;
   margin: 0;
+  background-image: url("/ps2background.jpg");
+  background-size: cover;
+  background-position: center;
 }
 .wrapper {
   box-sizing: border-box;
   min-height: 100%;
   display: flex;
   flex-direction: column;
+}
+
+:root {
+  --nat-navbar-bg: #303d66;
+  --nat-navbar-bg-rgb: 48, 61, 102;
+  --nat-navbar-text-color: #ffffff; 
+}
+
+.navbar .navbar-brand {
+  color: var(--nat-navbar-text-color) !important;
+  --nat-navbar-bg-color:var(--nat-navbar-bg)
+}
+
+.navbar .nav-link, 
+.navbar .dropdown-toggle {
+  color: var(--nat-navbar-text-color) !important;
+}
+
+.navbar .navbar-toggler {
+  border-color: var(--nat-navbar-text-color) !important;
+}
+
+.navbar .navbar-toggler-icon {
+  filter: invert(1);
+}
+
+.footer, footer a {
+  color: var(--nat-navbar-text-color);
 }
